@@ -1,24 +1,14 @@
-# Bref example applications
+# Bref example applications (obsolete)
 
-This repository contains examples of serverless PHP applications built with [Bref](https://bref.sh).
+> [!WARNING]
+> **This repository is no longer maintained.** The examples use old versions of Bref, PHP, Laravel and Symfony, and the CI examples install the upstream `serverless` CLI instead of the one Bref uses. Do not use them as a starting point.
 
-## Symfony
+Follow the Bref documentation instead:
 
-- [symfony](Symfony/symfony): unmodified (empty) Symfony project.
-  This directory can be used to _diff_ with the other projects to visualize the differences.
-- [assets](Symfony/assets)
-- [sqs](Symfony/sqs)
-
-## Laravel
-
-- [laravel](Laravel/laravel): unmodified (empty) Laravel project.
-  This directory can be used to _diff_ with the other projects to visualize the differences.
-- [base](Laravel/base): Simple Laravel app running on Lambda.
-- [queues](Laravel/queues): Laravel Queues on Lambda.
-- [planetscale](Laravel/planetscale): Laravel with [PlanetScale](https://planetscale.com/) as the database.
-
-## CI/CD
-
-- [GitHub Actions](CI/GitHubAction)
-- [GitLab CI](CI/GitLab)
-- [Bitbucket](CI/Bitbucket)
+- [Getting started](https://bref.sh/docs/setup)
+- [Laravel](https://bref.sh/docs/laravel/getting-started), [Laravel Queues](https://bref.sh/docs/laravel/queues)
+- [Symfony](https://bref.sh/docs/symfony/getting-started), [Symfony Messenger](https://bref.sh/docs/symfony/messenger)
+- [Other frameworks or plain PHP](https://bref.sh/docs/default/getting-started)
+- [Websites and assets](https://bref.sh/docs/use-cases/websites)
+- [PlanetScale](https://bref.sh/docs/environment/database-planetscale)
+- Deploying from CI: [with Bref Cloud](https://bref.sh/docs/cloud-deploy#deploying-from-github-actions), [with the `serverless` CLI](https://bref.sh/docs/deploy#automating-deployments)
